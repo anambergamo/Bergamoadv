@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ana Maria C. Bergamo | Advocacia e Consultoria</title>
+    <meta name="description" content="Advocacia especializada em Direito Civil, Consumidor e Família. Atendimento personalizado e humanizado. OAB/SP 473.632.">
+    <meta name="author" content="Ana Maria C. Bergamo" />
+
+    
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://storage.googleapis.com/gpt-engineer-file-uploads/aJA0o0FRnjUTPvUaknYfEIgFBK23/social-images/social-1773070335015-AB-Simbolo.webp">
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Lovable" />
+    <meta name="twitter:image" content="https://storage.googleapis.com/gpt-engineer-file-uploads/aJA0o0FRnjUTPvUaknYfEIgFBK23/social-images/social-1773070335015-AB-Simbolo.webp">
+    <meta property="og:title" content="Ana Maria C. Bergamo | Advocacia e Consultoria">
+  <meta name="twitter:title" content="Ana Maria C. Bergamo | Advocacia e Consultoria">
+  <meta property="og:description" content="Advocacia especializada em Direito Civil, Consumidor e Família. Atendimento personalizado e humanizado. OAB/SP 473.632.">
+  <meta name="twitter:description" content="Advocacia especializada em Direito Civil, Consumidor e Família. Atendimento personalizado e humanizado. OAB/SP 473.632.">
+</head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
